@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>For You ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+
+  <!-- Floating Hearts Background -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- INTRO SCREEN -->
+  <section class="screen intro-screen active" id="introScreen">
+    <div class="intro-content">
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+          <div class="letter">💌</div>
+        </div>
+      </div>
+      <h2 class="intro-text">You've got a special message</h2>
+      <button class="btn-glow" id="openBtn">Open It</button>
+    </div>
+  </section>
+
+  <!-- SLIDESHOW / MESSAGE SCREENS -->
+  <section class="screen message-screen" id="messageScreen">
+    <div class="slides-container" id="slidesContainer">
+
+      <div class="slide" data-index="0">
+        <div class="slide-icon">🙂</div>
+        <h1 class="script-text">Hey Katelyn</h1>
+        <p class="fade-up">I wanted to ask you something real.</p>
+
+        </div>
+        <div class="slide" data-index="1">
+          <div class="slide-icon">🫶</div>
+          <h1 class="script-text">I really like you</h1>
+          <p class="fade-up">You make my days better just by being around.</p>
+        </div>
+        <div class="slide" data-index="2">
+          <div class="slide-icon">🙂</div>
+          <h1 class="script-text">You make me smile</h1>
+          <p class="fade-up">I always look forward to seeing you.</p>
+        </div>
+        <div class="slide" data-index="3">
+          <div class="slide-icon">😅</div>
+          <h1 class="script-text">You make me a little nervous</h1>
+          <p class="fade-up">But in a good way.</p>
+        </div>
+        <div class="slide" data-index="4">
+          <div class="slide-icon">🙃</div>
+          <h1 class="script-text">So...</h1>
+          <p class="fade-up">I just want to be honest with you.</p>
+        </div>
+        <div class="slide" data-index="5">
+          <div class="slide-icon">❓</div>
+          <h1 class="script-text">I have a question</h1>
+          <p class="fade-up"></p>
+          <button class="btn-glow next-question-btn" id="goToQuestion">See my question</button>
+        </div>
+
+    </div>
+
+    <!-- Slide progress dots -->
+    <div class="progress-dots" id="progressDots"></div>
+  </section>
+
+  <!-- THE BIG QUESTION -->
+  <section class="screen question-screen" id="questionScreen">
+    <div class="question-content">
+      <div class="big-heart-pulse">🤍</div>
+      <h1 class="script-text big-question">Katelyn, will you be my girlfriend?</h1>
+
+      <div class="button-row">
+        <button class="btn-yes" id="yesBtn">Yes</button>
+        <button class="btn-no" id="noBtn">No</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- YES SCREEN - CELEBRATION -->
+  <section class="screen celebrate-screen" id="celebrateScreen">
+    <canvas id="confettiCanvas"></canvas>
+    <div class="celebrate-content">
+      <div class="celebrate-emoji">😄</div>
+      <h1 class="script-text celebrate-title">Awesome!</h1>
+      <p class="celebrate-sub">Thanks for saying yes.</p>
+      <div class="heart-rain" id="heartRain"></div>
+      <p class="celebrate-footer">You made my day.</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
